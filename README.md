@@ -42,7 +42,7 @@ I served as the central decision-maker and coordinator across vendors, finance, 
 | Executive Reporting | Delivered status updates and escalation paths to CIO and senior leadership |
 | Risk Management | Identified and resolved site-level blockers before they impacted deployment timelines |
 
-![Hierarchy](assets/decision-authority-responsibility-model.png)
+![Decision Authority & Responsibility Model](assets/decision-authority-responsibility-model.png)
 ---
 
 ## Solution: Multi-Vendor Deployment Workflow
@@ -110,7 +110,7 @@ To eliminate manual follow-up bottlenecks, I built a Monday.com automation layer
 
 ![Super Mail](assets/monday-supermail-automation-email.png)
 
-![Subtasks](assets/monday-execution-subtasks.png)
+![Monday Execution Subtasks](assets/monday-execution-subtasks.png)
 ---
 
 ## Financial & Procurement Control
