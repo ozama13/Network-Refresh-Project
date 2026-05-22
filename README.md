@@ -124,8 +124,6 @@ All financial activity was managed in **Microsoft 365 Business Central**, mainta
 
 ![Business Central](assets/365-business-central-project-card.png)
 
-![Status 2](assets/monday-site-status-board-2.png)
-
 ---
 
 ## Results & Impact
